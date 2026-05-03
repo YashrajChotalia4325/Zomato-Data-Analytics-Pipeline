@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ZOMATO_DB
+    schema: RAW
+    tables:
+      - name: zomato_restaurants

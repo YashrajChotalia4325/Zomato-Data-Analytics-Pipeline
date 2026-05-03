@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_zomato
+    description: "Cleaned and standardized Zomato restaurant data"
+    columns:
+      - name: name
+        description: "Restaurant name"
+        tests:
+          - not_null
+      - name: location
+        description: "Area in Bangalore"
+        tests:
+          - not_null
+
+  - name: mart_zomato
+    description: "Final analysis-ready restaurant table with categories"
+    columns:
+      - name: name
+        tests:
+          - not_null
+      - name: rating_category
+        tests:
+          - not_null
+          - accepted_values:
+              values: ['Excellent', 'Good', 'Average', 'Poor']
